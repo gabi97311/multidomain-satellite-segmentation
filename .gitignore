@@ -21,6 +21,7 @@ env/
 data/
 cache/
 checkpoints/*
+!checkpoints/run_registry.json
 !checkpoints/dl/
 checkpoints/dl/*
 !checkpoints/dl/ablation_summary.json
