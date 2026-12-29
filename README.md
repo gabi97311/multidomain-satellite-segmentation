@@ -10,9 +10,9 @@ Includes an interactive **FastAPI + React (Vite + Tailwind)** web application fo
 
 ## Pretrained Weights (Google Drive — No Retraining Needed)
 
-All trained model weights (`checkpoints/`, ~620 MB for the main models) are hosted externally to keep the Git repository lightweight:
+All 13 trained model weights (`checkpoints/`, 537 MB zipped) are hosted externally to keep the Git repository lightweight:
 
-> **Download link:** [Pretrained Model Checkpoints (Google Drive)](<PASTE_GOOGLE_DRIVE_LINK_HERE>)
+> **Download link:** [Pretrained Model Checkpoints — All 13 Models (Google Drive)](https://drive.google.com/file/d/1meIxQclNXg5U4s1azdax003SbZYpnnVr/view?usp=sharing)
 
 ### How to install weights
 1. Download the archive from the Google Drive link above.
@@ -85,8 +85,8 @@ All 5 generations of `U-Net (ResNet-34)` evaluated under an identical plain-infe
 
 ### 1. Clone & Install Dependencies
 ```powershell
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/gabi97311/multidomain-satellite-segmentation.git
+cd multidomain-satellite-segmentation
 
 python -m venv .venv
 .venv\Scripts\activate
