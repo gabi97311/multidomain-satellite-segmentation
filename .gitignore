@@ -69,7 +69,7 @@ kaggle.json
 *.pem
 
 # ==============================================================================
-# OS, IDE & Office Temporary Files
+# OS, IDE & Office Temporary / Presentation Files
 # ==============================================================================
 .DS_Store
 Thumbs.db
@@ -78,6 +78,6 @@ desktop.ini
 .idea/
 *.swp
 *.swo
-~$*.pptx
+*.pptx
 ~$*.docx
 ~$*.xlsx

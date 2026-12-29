@@ -74,7 +74,7 @@ All 5 generations of `U-Net (ResNet-34)` evaluated under an identical plain-infe
 │   ├── core/                # Shared utils, metrics, datasets, models, features
 │   ├── baseline/            # Audit, EDA, classical ML, DL training, ablations, eval
 │   ├── finetune/            # Multi-domain v2 (Universal) → v5 (Omni) training scripts
-│   └── reporting/           # Charts, galleries & PowerPoint generators
+│   └── reporting/           # Charts, galleries & multi-domain evaluation scripts
 ├── frontend/                # React 19 + Vite 6 + Tailwind v4 web UI
 └── figures/                 # EDA, ablation, XAI, dataset & evolution plots
 ```
