@@ -1,0 +1,62 @@
+{
+  "pca": {
+    "explained_variance_ratio": [
+      0.43256,
+      0.23842
+    ],
+    "cumulative_2d_variance": 0.67098,
+    "top_features_by_loading": [
+      "std3_G",
+      "std3_B",
+      "std3_R",
+      "std7_R",
+      "std7_G",
+      "std7_B",
+      "sobel_mag",
+      "mean3_G",
+      "B",
+      "mean3_B",
+      "G",
+      "V"
+    ]
+  },
+  "connected_components": {
+    "Building": {
+      "num_components": 3126,
+      "median_area_px": 1597.0,
+      "mean_area_px": 4215.5,
+      "p90_area_px": 11576.0
+    },
+    "Land": {
+      "num_components": 17804,
+      "median_area_px": 2.0,
+      "mean_area_px": 2912.3,
+      "p90_area_px": 612.4
+    },
+    "Road": {
+      "num_components": 521,
+      "median_area_px": 1847.0,
+      "mean_area_px": 17777.2,
+      "p90_area_px": 37400.0
+    },
+    "Vegetation": {
+      "num_components": 2600,
+      "median_area_px": 249.0,
+      "mean_area_px": 3925.5,
+      "p90_area_px": 5165.8
+    },
+    "Water": {
+      "num_components": 511,
+      "median_area_px": 2592.0,
+      "mean_area_px": 26383.9,
+      "p90_area_px": 35439.0
+    }
+  },
+  "duplicates_audit": {
+    "total_images_checked": 72,
+    "exact_md5_duplicates_count": 0,
+    "exact_md5_duplicates": {},
+    "perceptual_near_duplicates_le5_bits": [],
+    "min_cross_split_hamming_bits": 19
+  }
+}

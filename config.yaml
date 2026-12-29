@@ -1,0 +1,75 @@
+project:
+  name: "dubai_mbrsc_segmentation"
+  seed: 42
+  mlflow_tracking_uri: "sqlite:///mlflow.db"
+  mlflow_experiment: "dubai_aerial_segmentation"
+  data_version: "dubai_v1"
+
+data:
+  kaggle_handle: "humansintheloop/semantic-segmentation-of-aerial-imagery"
+  data_info_file: "cache/data_info.json"
+  split_file: "split.json"
+  patch_cache_dir: "cache/patches_512"
+  stats_file: "cache/train_stats.json"
+  patch_size: 512
+  ignore_index: 255
+  num_classes: 5
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  classes:
+    0:
+      name: "Building"
+      hex: "#3C1098"
+      rgb: [60, 16, 152]
+    1:
+      name: "Land"
+      hex: "#8429F6"
+      rgb: [132, 41, 246]
+    2:
+      name: "Road"
+      hex: "#6EC1E4"
+      rgb: [110, 193, 228]
+    3:
+      name: "Vegetation"
+      hex: "#FEDD3A"
+      rgb: [254, 221, 58]
+    4:
+      name: "Water"
+      hex: "#E2A929"
+      rgb: [226, 169, 41]
+  unlabeled:
+    name: "Unlabeled"
+    hex: "#9B9B9B"
+    rgb: [155, 155, 155]
+    index: 255
+
+ml:
+  train_sample_pixels: 50000
+  val_sample_pixels: 50000
+  optuna_trials: 30
+  n_jobs: -1
+  models_dir: "checkpoints/ml"
+
+dl:
+  batch_size: 6
+  mlp_batch_size: 4
+  num_workers: 2
+  pin_memory: true
+  persistent_workers: true
+  amp: true
+  max_epochs: 50
+  ablation_epochs: 20
+  early_stopping_patience: 10
+  default_lr: 0.0003
+  default_optimizer: "adamw"
+  default_loss: "ce_dice"
+  default_scheduler: "cosine"
+  checkpoints_dir: "checkpoints/dl"
+  registry_file: "checkpoints/run_registry.json"
+
+outputs:
+  figures_dir: "figures"
+  results_csv: "results.csv"
+  logs_dir: "logs"

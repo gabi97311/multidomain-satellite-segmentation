@@ -1,0 +1,83 @@
+# ==============================================================================
+# Python & Virtual Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ==============================================================================
+# Large ML Artifacts: Datasets, Patch Caches & Model Weights (>100 MB on GitHub)
+# ==============================================================================
+data/
+cache/
+checkpoints/*
+!checkpoints/dl/
+checkpoints/dl/*
+!checkpoints/dl/ablation_summary.json
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.tif
+*.tiff
+
+# ==============================================================================
+# Experiment Tracking, Logs, Smoke Tests & Runtime Uploads
+# ==============================================================================
+mlruns/
+mlflow.db
+mlflow.db-*
+logs/
+uploads/
+figures/smoke_dl/
+figures/smoke_eval/
+figures/smoke_ml/
+
+# ==============================================================================
+# Frontend (React + Vite)
+# ==============================================================================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# ==============================================================================
+# Secrets & Credentials (Never commit!)
+# ==============================================================================
+.env
+.env.*
+kaggle.json
+*.key
+*.pem
+
+# ==============================================================================
+# OS, IDE & Office Temporary Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+~$*.pptx
+~$*.docx
+~$*.xlsx

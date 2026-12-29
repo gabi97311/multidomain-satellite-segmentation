@@ -1,0 +1,106 @@
+{
+  "smoke": false,
+  "epochs_per_run": 20,
+  "winning_config": {
+    "loss": "ce_dice",
+    "optimizer": "adamw",
+    "lr": 0.0003,
+    "scheduler": "cosine"
+  },
+  "axes": {
+    "loss": [
+      {
+        "label": "ce",
+        "val_mIoU": 0.709042,
+        "config_hash": "d63cc2b7675b"
+      },
+      {
+        "label": "weighted_ce",
+        "val_mIoU": 0.677878,
+        "config_hash": "040f8a44560b"
+      },
+      {
+        "label": "dice",
+        "val_mIoU": 0.722636,
+        "config_hash": "1bf5b932f60e"
+      },
+      {
+        "label": "ce_dice",
+        "val_mIoU": 0.725146,
+        "config_hash": "6bdd3b9cff76"
+      }
+    ],
+    "optimizer": [
+      {
+        "label": "adam@0.0003",
+        "optimizer": "adam",
+        "lr": 0.0003,
+        "val_mIoU": 0.718104,
+        "config_hash": "3c56aed3ef25"
+      },
+      {
+        "label": "adamw@0.0003",
+        "optimizer": "adamw",
+        "lr": 0.0003,
+        "val_mIoU": 0.725146,
+        "config_hash": "6bdd3b9cff76"
+      },
+      {
+        "label": "sgd@0.0003",
+        "optimizer": "sgd",
+        "lr": 0.0003,
+        "val_mIoU": 0.344462,
+        "config_hash": "d0332a673c74"
+      },
+      {
+        "label": "sgd@0.01",
+        "optimizer": "sgd",
+        "lr": 0.01,
+        "val_mIoU": 0.690368,
+        "config_hash": "df84a1c5db9c"
+      }
+    ],
+    "lr": [
+      {
+        "label": "0.0001",
+        "lr": 0.0001,
+        "val_mIoU": 0.700267,
+        "config_hash": "41e818f83757"
+      },
+      {
+        "label": "0.0003",
+        "lr": 0.0003,
+        "val_mIoU": 0.725146,
+        "config_hash": "6bdd3b9cff76"
+      },
+      {
+        "label": "0.001",
+        "lr": 0.001,
+        "val_mIoU": 0.70981,
+        "config_hash": "89b42487f91d"
+      }
+    ],
+    "scheduler": [
+      {
+        "label": "constant",
+        "val_mIoU": 0.716454,
+        "config_hash": "b872261b4b2e"
+      },
+      {
+        "label": "linear",
+        "val_mIoU": 0.716683,
+        "config_hash": "e06c68b6d127"
+      },
+      {
+        "label": "cosine",
+        "val_mIoU": 0.725146,
+        "config_hash": "6bdd3b9cff76"
+      },
+      {
+        "label": "plateau",
+        "val_mIoU": 0.718774,
+        "config_hash": "1a514a4799ac"
+      }
+    ]
+  }
+}
